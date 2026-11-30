@@ -66,6 +66,8 @@ When `shekharkg.com` is ready to point at Firebase:
 
 `mail@shekharkg.com` is served by Google (the domain's MX records point to `smtp.google.com`). Leave those records alone when adding the hosting records.
 
+Cloudflare's Email Address Obfuscation rewrites `mailto:` links and needs a script to decode them, which the site's CSP (`script-src 'none'`) blocks. Every email link is wrapped in `<!--email_off-->…<!--/email_off-->` so Cloudflare leaves it alone. Keep that wrapper on any new email link, or turn the feature off in Cloudflare under **Scrape Shield**.
+
 ## GitHub Pages
 
 `github-pages/` is published to `shekharkg.github.io` by `.github/workflows/pages-redirect.yml`. It contains:

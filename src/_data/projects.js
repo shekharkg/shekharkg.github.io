@@ -33,7 +33,10 @@ export default [
       { value: "190", label: "Kotlin source files" },
       { value: "35", label: "test suites" },
     ],
-    links: [{ label: "Website", url: "https://shellphone.web.app" }],
+    links: [
+      { label: "Google Play", url: "https://play.google.com/store/apps/details?id=com.quillbyte.shellphone" },
+      { label: "Website", url: "https://shellphone.web.app" },
+    ],
     images: [
       { src: "/assets/img/projects/shellphone/02-type.jpg", alt: "ShellPhone search: typing 'ca' lists Camera and Calendar" },
       { src: "/assets/img/projects/shellphone/01-home.jpg", alt: "ShellPhone home screen with clock and prompt" },

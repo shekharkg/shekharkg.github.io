@@ -61,7 +61,7 @@
     <div class="wrap footer-row">
       <p>© {{ page.date | year }} {{ site.name }} · {{ site.studio.name }}</p>
       <ul class="inline-links">
-        <li><a href="mailto:{{ site.email }}">{{ site.email }}</a></li>
+        <!--email_off--><li><a href="mailto:{{ site.email }}">{{ site.email }}</a></li><!--/email_off-->
         {%- for l in site.links %}
         <li><a href="{{ l.url }}" rel="me">{{ l.label }}</a></li>
         {%- endfor %}
